@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Binary Search
+- [First Bad Version](./LeetCode/Easy/First%20Bad%20Version) - *Easy*
 - [Capacity To Ship Packages Within D Days](./LeetCode/Medium/Capacity%20To%20Ship%20Packages%20Within%20D%20Days) - *Medium*
 
 ## Graphs
